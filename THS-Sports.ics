@@ -4432,12 +4432,12 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2b4df2ecfbcaadc02d6ea0dd@twinsburg-athletics.local
-DTSTAMP:20261219T151810Z
-SUMMARY:Boys Freshman Basketball at Brecksville-Broadview Heights 12/29/202
- 69 Wadsworth 3:00 PM
+DTSTAMP:20261219T155015Z
+SEQUENCE:1
+SUMMARY:Boys Freshman Basketball at Brecksville-Broadview Heights
 DTSTART;TZID=America/New_York:20261222T163000
 DTEND;TZID=America/New_York:20261222T180000
-LOCATION:Brecksville-Broadview Heights 12/29/20269 Wadsworth 3:00 PM
+LOCATION:Brecksville-Broadview Heights High School
 DESCRIPTION:Away event\nDuration: 90 minutes (from _Event Durations.txt)\nS
  ource: Boys Freshman Basketball Schedule 2026_.pdf
 STATUS:CONFIRMED
@@ -4488,6 +4488,19 @@ DTEND;TZID=America/New_York:20261223T143000
 LOCATION:Twinsburg High School Gym
 DESCRIPTION:Home event\nDuration: 90 minutes (from _Event Durations.txt)\nS
  ource: Girls Varsity Basketball Schedule 2026_.pdf
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-1500-boys-freshman-basketball-wadsworth@twinsburg-athletics.
+ local
+DTSTAMP:20261219T155015Z
+SUMMARY:Boys Freshman Basketball vs Wadsworth
+DTSTART;TZID=America/New_York:20261229T150000
+DTEND;TZID=America/New_York:20261229T163000
+LOCATION:Twinsburg High School Gym
+DESCRIPTION:Home event\nDuration: 90 minutes (from _Event Durations.txt)\nS
+ ource: Boys Freshman Basketball Schedule 2026_.pdf
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
