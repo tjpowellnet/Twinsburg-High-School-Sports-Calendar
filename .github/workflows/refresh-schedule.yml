@@ -3,6 +3,14 @@ on:
   schedule:
     - cron: '17 11 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'schedule-source/Current Schedules/_Special Events.txt'
+      - 'schedule-source/Current Schedules/_Event Durations.txt'
+      - 'schedule-source/Current Schedules/_Home Locations.txt'
+      - 'schedule-source/Current Schedules/_Schedule Corrections.json'
+      - '.github/workflows/refresh-schedule.yml'
 permissions:
   contents: write
 concurrency:
