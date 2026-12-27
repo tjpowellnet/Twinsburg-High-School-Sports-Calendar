@@ -1,0 +1,10 @@
+[
+  {
+    "team": "Girls JV Basketball",
+    "date": "2026-12-16",
+    "opponent": "Kenston",
+    "original_time": "5:30AM",
+    "corrected_time": "5:30PM",
+    "note": "T.J. confirmed 5:30 PM on November 4, 2026. Applies to calendar and report generation."
+  }
+]

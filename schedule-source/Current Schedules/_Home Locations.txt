@@ -1,0 +1,23 @@
+Home Event Locations by Sport
+
+Sport			Location
+Soccer						Twinsburg High School Stadium
+Soccer JV-B					Twinsburg High School Grass Soccer Field Behind Twinsburg Fitness Center
+Football					Twinsburg High School Stadium
+Volleyball					Twinsburg High School Gym
+Tennis						Twinsburg High School Tennis Courts
+Gymnastics					Twinsburg Gym World
+Wrestling					Twinsburg High School Gym
+Track						Twinsburg High School Stadium
+Softball					Twinsburg High School Softball Field
+Baseball					Twinsburg High School Baseball Field
+Bowling						Rosland Lanes
+Swimming & Diving			Twinsburg Fitness Center
+Gymnastics					Gym World - Twinsburg
+Varsity Basketball			Twinsburg High School Gym
+Junior Varsity Basketball	Twinsburg High School Gym
+JV Basketball				Twinsburg High School Gym
+Freshman Basketball			Twinsburg High School Gym
+RBC Basketball				Chamberlin Middle School
+
+For Golf Events never list a location, show it as "Unknown"

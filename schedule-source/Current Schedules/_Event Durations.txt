@@ -1,0 +1,15 @@
+Event Durations
+
+Unless specified in the table below or elsewhere assume all events have a duration or 120 min
+
+Event Type					Duration
+Football					180 min
+Soccer						120 min
+Volleyball					60 min
+RBC Basketball				120 min
+Varsity Basketball			90 min
+Junior Varsity Basketball	90 min
+JV Basketball				90 min
+Freshman Basketball			90 min
+Swimming & Diving			120 min
+Gymnastics					120 min

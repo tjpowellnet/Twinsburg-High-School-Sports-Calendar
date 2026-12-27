@@ -1,0 +1,5185 @@
+{
+  "refreshedAt": "2026-12-27T17:26:12.064982+00:00",
+  "events": [
+    {
+      "date": "2025-12-06",
+      "time": "9:30AM",
+      "team": "RBC Wrestling",
+      "opponent": "Twinsburg Duals",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2025-12-10",
+      "time": "5:00PM",
+      "team": "RBC Wrestling",
+      "opponent": "Wadsworth",
+      "away": true,
+      "special": false,
+      "location": "Wadsworth",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2025-12-16",
+      "time": "5:00PM",
+      "team": "RBC Wrestling",
+      "opponent": "Wadsworth vs. Solon & Stow",
+      "away": true,
+      "special": false,
+      "location": "Wadsworth vs. Solon & Stow",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2025-12-20",
+      "time": "9:00AM",
+      "team": "RBC Wrestling",
+      "opponent": "West G Duals",
+      "away": true,
+      "special": false,
+      "location": "West G Duals",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-01-07",
+      "time": "4:30PM",
+      "team": "RBC Wrestling",
+      "opponent": "Brecksville",
+      "away": true,
+      "special": false,
+      "location": "Brecksville",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-01-10",
+      "time": "9:00AM",
+      "team": "RBC Wrestling",
+      "opponent": "Lake Tournament",
+      "away": true,
+      "special": false,
+      "location": "Lake Tournament",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-01-13",
+      "time": "5:00PM",
+      "team": "RBC Wrestling",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-01-16",
+      "time": "9:00AM",
+      "team": "RBC Wrestling",
+      "opponent": "Streetsboro Bash Tournament",
+      "away": true,
+      "special": false,
+      "location": "Streetsboro Bash Tournament",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-01-20",
+      "time": "5:00PM",
+      "team": "RBC Wrestling",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-01-23",
+      "time": "4:30PM",
+      "team": "RBC Wrestling",
+      "opponent": "Mariola Tournament",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-01-24",
+      "time": "9:00AM",
+      "team": "RBC Wrestling",
+      "opponent": "Mariola Tournament",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "RBC Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-08-03",
+      "time": "8:00AM",
+      "team": "Boys JV Golf",
+      "opponent": "Punderson Tournament",
+      "away": true,
+      "special": false,
+      "location": "Punderson Tournament",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-03",
+      "time": "9:00AM",
+      "team": "Girls Golf",
+      "opponent": "Spartan Invitational- @ Chenoweth GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-04",
+      "time": "8:30AM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Suburban League Tournament #1 -JE Goodpark",
+      "away": true,
+      "special": false,
+      "location": "Suburban League Tournament #1 -JE Goodpark",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "2:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Streetsboro",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "Boys JV Soccer vs Eastlake (Scrimmage)",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "7:00PM",
+      "team": "Special Event",
+      "opponent": "Boys Varsity Soccer vs Eastlake (Scrimmage)",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-06",
+      "time": "10:30AM",
+      "team": "Girls Golf",
+      "opponent": "Suburban League Tournament #1-@ Goodpark GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-06",
+      "time": "11:00AM",
+      "team": "Boys JV Golf",
+      "opponent": "Chagrin Falls @ Tanglewood",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-06",
+      "time": "TBD",
+      "team": "Boys Varsity Golf",
+      "opponent": "Jim Betty Invitational-TurkeyFoot GC",
+      "away": true,
+      "special": false,
+      "location": "Jim Betty Invitational-TurkeyFoot GC",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-07",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "Varsity Football Scrimmage",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-08",
+      "time": "3:00PM",
+      "team": "Special Event",
+      "opponent": "Boys JV Soccer vs Olmstead Falls (Scrimmage)",
+      "away": true,
+      "special": true,
+      "location": "Away",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-08",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "Boys Varsity Soccer vs Olmstead Falls (Scrimmage)",
+      "away": true,
+      "special": true,
+      "location": "Away",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-08",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "Girls JV Soccer vs Medina (Scrimmage)",
+      "away": true,
+      "special": true,
+      "location": "Away",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-08",
+      "time": "7:00PM",
+      "team": "Special Event",
+      "opponent": "Girls Varsity Soccer vs Medina (Scrimmage)",
+      "away": true,
+      "special": true,
+      "location": "Away",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-10",
+      "time": "1:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "Hudson",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-10",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Hudson",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-10",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "Boys JV Soccer vs Lakewood (Scrimmage)",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-10",
+      "time": "7:00PM",
+      "team": "Special Event",
+      "opponent": "Boys Varsity Soccer vs Lakewood (Scrimmage)",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-11",
+      "time": "10:00AM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Highland",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-11",
+      "time": "11:00AM",
+      "team": "Boys JV Golf",
+      "opponent": "Willoughby South @ Manikiki GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-11",
+      "time": "11:00AM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Willoughby South",
+      "away": true,
+      "special": false,
+      "location": "Willoughby South",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-11",
+      "time": "2:30PM",
+      "team": "Girls Golf",
+      "opponent": "Brecksville @ Gleneagles GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-12",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Strongsville",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-12",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Strongsville",
+      "away": true,
+      "special": false,
+      "location": "Strongsville",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "2:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Brunswick",
+      "away": true,
+      "special": false,
+      "location": "Brunswick",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Brunswick",
+      "away": true,
+      "special": false,
+      "location": "Brunswick",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "Varsity Football Scrimmage",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "8:30AM",
+      "team": "Girls Golf",
+      "opponent": "Solon Lady Comets Classic- @ Grantwood GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-14",
+      "time": "12:00PM",
+      "team": "Girls Golf",
+      "opponent": "Suburban League Tournament #2 @ Fox Den GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-14",
+      "time": "3:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Brecksville-Broadview Heights",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-14",
+      "time": "5:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Brecksville-Broadview Heights",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-14",
+      "time": "8:00AM",
+      "team": "Boys JV Golf",
+      "opponent": "Solon @ Grantwood GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-15",
+      "time": "3:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Hudson",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-08-15",
+      "time": "5:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Hudson",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-17",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "North Royalton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-17",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "North Royalton",
+      "away": true,
+      "special": false,
+      "location": "North Royalton",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-17",
+      "time": "9:00AM",
+      "team": "Boys Varsity Golf",
+      "opponent": "NDCL Lion Classic- Quail Hollow CC",
+      "away": true,
+      "special": false,
+      "location": "NDCL Lion Classic- Quail Hollow CC",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-18",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Our Lady of the Elms",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-18",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Our Lady of the Elms",
+      "away": true,
+      "special": false,
+      "location": "Our Lady of the Elms",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-18",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "St. Ignatius",
+      "away": true,
+      "special": false,
+      "location": "St. Ignatius",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-18",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "St. Ignatius",
+      "away": true,
+      "special": false,
+      "location": "St. Ignatius",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-18",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "St. Ignatius",
+      "away": true,
+      "special": false,
+      "location": "St. Ignatius",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-19",
+      "time": "2:50PM",
+      "team": "Boys JV Golf",
+      "opponent": "Kenston @ Tanglewood",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-19",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-19",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-19",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Chagrin Falls",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-20",
+      "time": "3:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "NDCL",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-20",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "St. Joe\u2019s",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-20",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "St. Joe\u2019s",
+      "away": true,
+      "special": false,
+      "location": "St. Joe\u2019s",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-20",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Walsh Jesuit",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Grass Soccer Field Behind Twinsburg Fitness Center",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-21",
+      "time": "4:00PM",
+      "team": "Special Event",
+      "opponent": "Back to School Tailgate",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School Stadium",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-21",
+      "time": "6:15PM",
+      "team": "Special Event",
+      "opponent": "THS Stadium Re-Dedication",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School Stadium",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-08-21",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Kent",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-08-22",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-08-22",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-22",
+      "time": "9:00AM",
+      "team": "Freshman Football",
+      "opponent": "Kent",
+      "away": true,
+      "special": false,
+      "location": "Kent",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-08-22",
+      "time": "9:00AM",
+      "team": "JV Football",
+      "opponent": "Kent",
+      "away": true,
+      "special": false,
+      "location": "Kent",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-08-24",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-24",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Brecksville",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Brecksville",
+      "away": true,
+      "special": false,
+      "location": "Brecksville",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "3:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Brecksville-Broadview Heights",
+      "away": true,
+      "special": false,
+      "location": "Brecksville-Broadview Heights",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "3:00PM",
+      "team": "Girls Golf",
+      "opponent": "Woodridge @ Gleneagles GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "5:30PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Brush",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Grass Soccer Field Behind Twinsburg Fitness Center",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-27",
+      "time": "3:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "CVCA",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-27",
+      "time": "3:30PM",
+      "team": "Boys JV Golf",
+      "opponent": "Nordonia @ Gleneagles GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-27",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-08-27",
+      "time": "6:00PM",
+      "team": "Freshman Football",
+      "opponent": "Bedford",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-08-27",
+      "time": "6:00PM",
+      "team": "JV Football",
+      "opponent": "Bedford",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-08-27",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-08-27",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-08-28",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Bedford",
+      "away": true,
+      "special": false,
+      "location": "Bedford",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "10:00AM",
+      "team": "Freshman Volleyball",
+      "opponent": "Avon Lake",
+      "away": true,
+      "special": false,
+      "location": "Avon Lake",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "11:00AM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Mentor",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "11:00AM",
+      "team": "JV Volleyball",
+      "opponent": "Avon Lake",
+      "away": true,
+      "special": false,
+      "location": "Avon Lake",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "12:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Avon Lake",
+      "away": true,
+      "special": false,
+      "location": "Avon Lake",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "1:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Mentor",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "2:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Tanglewood vs. NDCL",
+      "away": true,
+      "special": false,
+      "location": "Tanglewood vs. NDCL",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "2:00PM",
+      "team": "Girls Golf",
+      "opponent": "Tanglewood vs NDCL",
+      "away": true,
+      "special": false,
+      "location": "Tanglewood vs NDCL",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "3:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Mentor",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "5:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Mentor",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "5:30PM",
+      "team": "Cross Country",
+      "opponent": "HOKA Night Showcase",
+      "away": true,
+      "special": false,
+      "location": "HOKA Night Showcase",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-08-29",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Mentor",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-08-31",
+      "time": "1:30PM",
+      "team": "Girls Golf",
+      "opponent": "Suburban League Tournament #3 @ Seneca GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-08-31",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Walsh",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-31",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Walsh",
+      "away": true,
+      "special": false,
+      "location": "Walsh",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-08-31",
+      "time": "8:00AM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Suburban League Tournament #2- Seneca GC",
+      "away": true,
+      "special": false,
+      "location": "Suburban League Tournament #2- Seneca GC",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-01",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "WRA",
+      "away": true,
+      "special": false,
+      "location": "WRA",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-01",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-01",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-01",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-01",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-01",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-02",
+      "time": "3:00PM",
+      "team": "Boys JV Golf",
+      "opponent": "CVCA @Brookledge GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-02",
+      "time": "3:30PM",
+      "team": "Girls Golf",
+      "opponent": "Brecksville @ Seneca GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-02",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-02",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-02",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-09-02",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-03",
+      "time": "3:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Gilmour Academy",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-03",
+      "time": "4:30PM",
+      "team": "Freshman Football",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-03",
+      "time": "4:30PM",
+      "team": "JV Football",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-03",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-03",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-04",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Solon",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-05",
+      "time": "8:00AM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Highland (Tournament)",
+      "away": true,
+      "special": false,
+      "location": "Highland (Tournament)",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-05",
+      "time": "9:00AM",
+      "team": "Cross Country",
+      "opponent": "Ashland Invitational",
+      "away": true,
+      "special": false,
+      "location": "Ashland Invitational",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "3:30PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Chagrin Falls",
+      "away": true,
+      "special": false,
+      "location": "Chagrin Falls",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Beachwood",
+      "away": true,
+      "special": false,
+      "location": "Beachwood",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "5:30PM",
+      "team": "JV Volleyball",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "3:00PM",
+      "team": "Girls Golf",
+      "opponent": "Streetsboro @ Gleneagles GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "3:30PM",
+      "team": "Boys JV Golf",
+      "opponent": "Brecksville @ Sleepy Hollow GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "6:00PM",
+      "team": "Freshman Football",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "6:00PM",
+      "team": "JV Football",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "6:15PM",
+      "team": "Cross Country",
+      "opponent": "Kenston Invitational",
+      "away": true,
+      "special": false,
+      "location": "Kenston Invitational",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-09",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "3:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Brecksville-Browadview Heights",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "3:40PM",
+      "team": "Girls Golf",
+      "opponent": "Woodridge @ Brookledge GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "5:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "Hudson",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-11",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-12",
+      "time": "9:00AM",
+      "team": "Varsity Volleyball",
+      "opponent": "Western Reserve Academy Tournament",
+      "away": true,
+      "special": false,
+      "location": "Western Reserve Academy Tournament",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-14",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-14",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-14",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Chippewa",
+      "away": true,
+      "special": false,
+      "location": "Chippewa",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-09-14",
+      "time": "7:00AM",
+      "team": "Girls Golf",
+      "opponent": "Summit County Cup- @ Chenoweth GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-14",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Chippewa",
+      "away": true,
+      "special": false,
+      "location": "Chippewa",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-14",
+      "time": "8:30AM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Stow Bulldog Invitational",
+      "away": true,
+      "special": false,
+      "location": "Stow Bulldog Invitational",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-15",
+      "time": "12:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Suburban League Tournament #3- Windmill Lakes GC",
+      "away": true,
+      "special": false,
+      "location": "Suburban League Tournament #3- Windmill Lakes GC",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-15",
+      "time": "3:00PM",
+      "team": "Boys JV Golf",
+      "opponent": "Solon @ Gleneagles GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-15",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-15",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-15",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-15",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-15",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-16",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Mentor",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-16",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Mentor",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-16",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "Hudson",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-16",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "Hudson",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-16",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-16",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "Hudson",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "3:40PM",
+      "team": "Girls Golf",
+      "opponent": "Brecksville @ Seneca GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "University School",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "University School",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Grass Soccer Field Behind Twinsburg Fitness Center",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "5:00PM",
+      "team": "Freshman Football",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "University School",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-18",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-18",
+      "time": "8:00AM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Highland (Tournament)",
+      "away": true,
+      "special": false,
+      "location": "Highland (Tournament)",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-19",
+      "time": "11:00AM",
+      "team": "Girls JV Soccer",
+      "opponent": "CVCA",
+      "away": true,
+      "special": false,
+      "location": "CVCA",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-09-19",
+      "time": "1:30PM",
+      "team": "Cross Country",
+      "opponent": "Boardman Invitational",
+      "away": true,
+      "special": false,
+      "location": "Boardman Invitational",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-09-19",
+      "time": "9:30AM",
+      "team": "JV Football",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "2:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Aurora Invitational",
+      "away": true,
+      "special": false,
+      "location": "Aurora Invitational",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "3:15PM",
+      "team": "Girls Golf",
+      "opponent": "Streetsboro @ Twin Lakes CC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "5:30PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Brush",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Grass Soccer Field Behind Twinsburg Fitness Center",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-23",
+      "time": "3:00PM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-23",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Medina",
+      "away": true,
+      "special": false,
+      "location": "Medina",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-23",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Medina",
+      "away": true,
+      "special": false,
+      "location": "Medina",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-23",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-23",
+      "time": "9:00AM",
+      "team": "Girls Golf",
+      "opponent": "Suburban League Tournament #4 @ Tanglewood GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "3:00PM",
+      "team": "Boys JV Golf",
+      "opponent": "Kenston @ Gleneagles GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "4:00PM",
+      "team": "Girls JV Tennis",
+      "opponent": "Wadsworth",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Tennis Courts",
+      "source": "Girls JV Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "4:00PM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Wadsworth",
+      "away": true,
+      "special": false,
+      "location": "Wadsworth",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Walsh Jesuit",
+      "away": true,
+      "special": false,
+      "location": "Walsh Jesuit",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "5:30PM",
+      "team": "Freshman Football",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "5:30PM",
+      "team": "JV Football",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "9:00AM",
+      "team": "Boys Varsity Golf",
+      "opponent": "Suburban League Tournament #4- Pine Hills GC",
+      "away": true,
+      "special": false,
+      "location": "Suburban League Tournament #4- Pine Hills GC",
+      "source": "Boys Varsity Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-25",
+      "time": "6:00PM",
+      "team": "Special Event",
+      "opponent": "Senior Night (XC, Golf, Tennis, etc)",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School Stadium",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-09-25",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-09-26",
+      "time": "3:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Avon Lake",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Grass Soccer Field Behind Twinsburg Fitness Center",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-26",
+      "time": "3:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Jackson",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-09-26",
+      "time": "4:30PM",
+      "team": "Special Event",
+      "opponent": "Youth Soccer Day - Girls",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-09-26",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Avon Lake",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-26",
+      "time": "5:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Jackson",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-26",
+      "time": "6:30PM",
+      "team": "Special Event",
+      "opponent": "Youth Soccer Day - Boys",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-09-26",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Avon Lake",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-26",
+      "time": "9:00AM",
+      "team": "Cross Country",
+      "opponent": "Cloverleaf Invitational",
+      "away": true,
+      "special": false,
+      "location": "Cloverleaf Invitational",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-09-28",
+      "time": "8:00AM",
+      "team": "Girls Varsity Tennis",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Girls Varsity Tennis Schedule.pdf"
+    },
+    {
+      "date": "2026-09-29",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-29",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "Hudson",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Grass Soccer Field Behind Twinsburg Fitness Center",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-29",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-09-29",
+      "time": "6:30PM",
+      "team": "Special Event",
+      "opponent": "THS Boys Soccer Senior Night",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-09-29",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-29",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-09-30",
+      "time": "2:30PM",
+      "team": "Boys JV Golf",
+      "opponent": "Nordonia @ Ellsworth GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Boys JV Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-09-30",
+      "time": "5:30PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-09-30",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-09-30",
+      "time": "8:30AM",
+      "team": "Girls Golf",
+      "opponent": "Sectional @ Fox Den GC",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School",
+      "source": "Girls Golf Schedule.pdf"
+    },
+    {
+      "date": "2026-10-01",
+      "time": "5:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "North Royalton",
+      "away": true,
+      "special": false,
+      "location": "North Royalton",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-01",
+      "time": "5:30PM",
+      "team": "Boys JV Soccer",
+      "opponent": "North Royalton",
+      "away": true,
+      "special": false,
+      "location": "North Royalton",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-01",
+      "time": "6:00PM",
+      "team": "Freshman Football",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-01",
+      "time": "6:00PM",
+      "team": "JV Football",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-01",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-10-01",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "North Royalton",
+      "away": true,
+      "special": false,
+      "location": "North Royalton",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-01",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-02",
+      "time": "6:00PM",
+      "team": "Special Event",
+      "opponent": "Homecoming Parade and Court",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School Stadium",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-02",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-03",
+      "time": "10:00AM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Green",
+      "away": true,
+      "special": false,
+      "location": "Green",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-03",
+      "time": "11:00AM",
+      "team": "Boys JV Soccer",
+      "opponent": "Shaker Heights",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-03",
+      "time": "12:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Green",
+      "away": true,
+      "special": false,
+      "location": "Green",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-10-03",
+      "time": "1:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Shaker Heights",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-03",
+      "time": "8:30AM",
+      "team": "Cross Country",
+      "opponent": "Woodridge Invitational",
+      "away": true,
+      "special": false,
+      "location": "Woodridge Invitational",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-10-05",
+      "time": "5:30PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-06",
+      "time": "5:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-06",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-06",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-10-06",
+      "time": "6:30PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-06",
+      "time": "7:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-07",
+      "time": "4:30PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Hathaway Brown",
+      "away": true,
+      "special": false,
+      "location": "Hathaway Brown",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-07",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-10-07",
+      "time": "5:30PM",
+      "team": "JV Volleyball",
+      "opponent": "Hathaway Brown",
+      "away": true,
+      "special": false,
+      "location": "Hathaway Brown",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-10-07",
+      "time": "6:30PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Hathaway Brown",
+      "away": true,
+      "special": false,
+      "location": "Hathaway Brown",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-07",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-08",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-08",
+      "time": "6:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-10-08",
+      "time": "6:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-10-08",
+      "time": "6:30PM",
+      "team": "Special Event",
+      "opponent": "THS Volleyball Senior Night",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-08",
+      "time": "7:00PM",
+      "team": "Boys JV-B Soccer",
+      "opponent": "North Canton Hoover",
+      "away": true,
+      "special": false,
+      "location": "North Canton Hoover",
+      "source": "Boys JV-B Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-08",
+      "time": "7:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-09",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-10",
+      "time": "3:00PM",
+      "team": "Boys JV Soccer",
+      "opponent": "Beachwood",
+      "away": true,
+      "special": false,
+      "location": "Beachwood",
+      "source": "Boys JV Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-10",
+      "time": "5:00PM",
+      "team": "Boys Varsity Soccer",
+      "opponent": "Beachwood",
+      "away": true,
+      "special": false,
+      "location": "Beachwood",
+      "source": "Boys Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-10",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Berea-Midpark",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-10-10",
+      "time": "6:30PM",
+      "team": "Special Event",
+      "opponent": "THS Girls Soccer Senior Night",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-10",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Berea-Midpark",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-10",
+      "time": "9:30AM",
+      "team": "Freshman Football",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-10",
+      "time": "9:30AM",
+      "team": "JV Football",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-12",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Brecksville",
+      "away": true,
+      "special": false,
+      "location": "Brecksville",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-10-12",
+      "time": "7:00PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Brecksville",
+      "away": true,
+      "special": false,
+      "location": "Brecksville",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-13",
+      "time": "5:00PM",
+      "team": "Freshman Volleyball",
+      "opponent": "Stow",
+      "away": true,
+      "special": false,
+      "location": "Stow",
+      "source": "Freshman Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-13",
+      "time": "5:00PM",
+      "team": "JV Volleyball",
+      "opponent": "Stow",
+      "away": true,
+      "special": false,
+      "location": "Stow",
+      "source": "JV Volleyball Schedule .pdf"
+    },
+    {
+      "date": "2026-10-13",
+      "time": "6:00PM",
+      "team": "Varsity Volleyball",
+      "opponent": "Stow",
+      "away": true,
+      "special": false,
+      "location": "Stow",
+      "source": "Varsity Volleyball Schedule.pdf"
+    },
+    {
+      "date": "2026-10-14",
+      "time": "5:45PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Amherst Steele",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-10-14",
+      "time": "7:15PM",
+      "team": "Girls Varsity Soccer",
+      "opponent": "Amherst Steele",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Girls Varsity Soccer Schedule.pdf"
+    },
+    {
+      "date": "2026-10-15",
+      "time": "5:00PM",
+      "team": "Freshman Football",
+      "opponent": "Brecksville-Broadview Heights",
+      "away": true,
+      "special": false,
+      "location": "Brecksville-Broadview Heights",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-15",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Stow",
+      "away": true,
+      "special": false,
+      "location": "Stow",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-10-15",
+      "time": "5:00PM",
+      "team": "JV Football",
+      "opponent": "Brecksville-Broadview Heights",
+      "away": true,
+      "special": false,
+      "location": "Brecksville-Broadview Heights",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-16",
+      "time": "6:00PM",
+      "team": "Special Event",
+      "opponent": "Senior Night (Football, Band, Cheer)",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School Stadium",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-16",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Brecksville-Broadview Heights",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-17",
+      "time": "10:30AM",
+      "team": "Cross Country",
+      "opponent": "Suburban League Meet",
+      "away": true,
+      "special": false,
+      "location": "Silver Creek Metro Park",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-10-21",
+      "time": "4:30PM",
+      "team": "Freshman Football",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "Freshman Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-21",
+      "time": "5:00PM",
+      "team": "Girls JV Soccer",
+      "opponent": "Western Reserve Academy",
+      "away": true,
+      "special": false,
+      "location": "Western Reserve Academy",
+      "source": "Girls JV Soccer Schedule .pdf"
+    },
+    {
+      "date": "2026-10-22",
+      "time": "4:30PM",
+      "team": "JV Football",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Stadium",
+      "source": "JV Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-23",
+      "time": "7:00PM",
+      "team": "Varsity Football",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Varsity Football Schedule.pdf"
+    },
+    {
+      "date": "2026-10-24",
+      "time": "10:00AM",
+      "team": "Cross Country",
+      "opponent": "OHSAA District Meet",
+      "away": true,
+      "special": false,
+      "location": "Madison High School",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-10-26",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "Twinsburg Girls Volleyball vs Austintown-Fitch - District Semifinal",
+      "away": false,
+      "special": true,
+      "location": "Austintown Fitch High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-26",
+      "time": "7:00PM",
+      "team": "Special Event",
+      "opponent": "Twinsburg Girls Soccer vs Warren G. Harding - District Semifinal",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-28",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "Twinsburg Girls Volleyball vs Lakewood - District Final",
+      "away": false,
+      "special": true,
+      "location": "Maple Heights High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-28",
+      "time": "7:00PM",
+      "team": "Special Event",
+      "opponent": "Twinsburg Boys Soccer vs Massillon Washington - District Semifinal",
+      "away": false,
+      "special": true,
+      "location": "Home",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-31",
+      "time": "11:00AM",
+      "team": "Special Event",
+      "opponent": "Twinsburg Boys Soccer vs Walsh - District Final",
+      "away": false,
+      "special": true,
+      "location": "Strongsville High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-10-31",
+      "time": "11:50AM",
+      "team": "Cross Country",
+      "opponent": "Regionals",
+      "away": true,
+      "special": false,
+      "location": "Boardman High School",
+      "source": "Cross Country Schedule.pdf"
+    },
+    {
+      "date": "2026-10-31",
+      "time": "2:00PM",
+      "team": "Special Event",
+      "opponent": "Twinsburg Girls Soccer vs North Royalton - District Final",
+      "away": false,
+      "special": true,
+      "location": "Howland High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-11-04",
+      "time": "7:00PM",
+      "team": "Special Event",
+      "opponent": "Twinsburg Boys Soccer vs Hoover - Regional Semi-Final",
+      "away": false,
+      "special": true,
+      "location": "Bo Rein Stadium - Niles McKinley High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "2:00PM",
+      "team": "Special Event",
+      "opponent": "Twinsburg Boys Soccer vs Brecksville-Broadview Hts - Regional Final",
+      "away": false,
+      "special": true,
+      "location": "Tallmadge High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "9:00AM",
+      "team": "Boys Bowling",
+      "opponent": "Preseason Tournament",
+      "away": true,
+      "special": false,
+      "location": "Roseland Lanes (Varsity)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "9:00AM",
+      "team": "Girls Bowling",
+      "opponent": "Preseason Tournament",
+      "away": true,
+      "special": false,
+      "location": "Roseland Lanes (Varsity)",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-11-16",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-11-16",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-11-21",
+      "time": "12:00PM",
+      "team": "Boys Bowling",
+      "opponent": "State Kick Off",
+      "away": true,
+      "special": false,
+      "location": "HPL Bowling Center (Varsity)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "3:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Ursuline",
+      "away": true,
+      "special": false,
+      "location": "Hiram",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Streetsboro",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Streetsboro",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "North Woods Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "North Woods Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Mentor",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Mentor",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "4:00PM",
+      "team": "Wrestling",
+      "opponent": "North Coast Classic",
+      "away": true,
+      "special": false,
+      "location": "Independence Fieldhouse",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "5:00PM",
+      "team": "Swimming & Diving",
+      "opponent": "Western Reserve Academy",
+      "away": true,
+      "special": false,
+      "location": "Western Reserve Academy",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "5:30PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Andrews Osborne Academy",
+      "away": true,
+      "special": false,
+      "location": "Andrews Osborne Academy",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Andrews Osborne Academy",
+      "away": true,
+      "special": false,
+      "location": "Andrews Osborne Academy",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "10:00AM",
+      "team": "Wrestling",
+      "opponent": "North Coast Classic",
+      "away": true,
+      "special": false,
+      "location": "Independence Fieldhouse",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "11:30AM",
+      "team": "Girls JV Basketball",
+      "opponent": "North Royalton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "12:30PM",
+      "team": "Boys Bowling",
+      "opponent": "Muskingum Tournament",
+      "away": true,
+      "special": false,
+      "location": "AMF Hall of Fame Lanes (Varsity)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "12:30PM",
+      "team": "Girls Bowling",
+      "opponent": "Muskingum Tournament",
+      "away": true,
+      "special": false,
+      "location": "AMF Hall of Fame Lanes (Varsity)",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "1:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "North Royalton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "10:30AM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "VASJ",
+      "away": true,
+      "special": false,
+      "location": "Warrensville Heights",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "10:30AM",
+      "team": "Boys JV Basketball",
+      "opponent": "Cleveland Central Catholic",
+      "away": true,
+      "special": false,
+      "location": "Warrensville Heights",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Solon",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Medina",
+      "away": true,
+      "special": false,
+      "location": "AMF Medina Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Medina",
+      "away": true,
+      "special": false,
+      "location": "AMF Medina Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "6:00PM",
+      "team": "Wrestling",
+      "opponent": "JV Scramble",
+      "away": true,
+      "special": false,
+      "location": "Hudson High School",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "6:30PM",
+      "team": "Swimming & Diving",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Hiram College",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "4:00PM",
+      "team": "Wrestling",
+      "opponent": "Riverside Rumble",
+      "away": true,
+      "special": false,
+      "location": "Painesville",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "10:00AM",
+      "team": "Swimming & Diving",
+      "opponent": "Mentor",
+      "away": true,
+      "special": false,
+      "location": "Perry High School",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:30AM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Warrensville Heights",
+      "away": true,
+      "special": false,
+      "location": "Warrensville Heights",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:30AM",
+      "team": "Boys JV Basketball",
+      "opponent": "Glenville",
+      "away": true,
+      "special": false,
+      "location": "Warrensville Heights",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:30AM",
+      "team": "Girls JV Basketball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "1:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "9:00AM",
+      "team": "Wrestling",
+      "opponent": "Riverside Rumble",
+      "away": true,
+      "special": false,
+      "location": "Painesville",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "9:15AM",
+      "team": "Boys Bowling",
+      "opponent": "Step ladder Challenge",
+      "away": true,
+      "special": false,
+      "location": "Clutch Lanes (Varsity)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "9:15AM",
+      "team": "Girls Bowling",
+      "opponent": "Step ladder Challenge",
+      "away": true,
+      "special": false,
+      "location": "Clutch Lanes (Varsity)",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Hudson",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "Hudson",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "North woods Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "North woods Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "6:00PM",
+      "team": "Swimming & Diving",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg Fitness Center",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "3:45PM",
+      "team": "Boys Bowling",
+      "opponent": "Streetsboro",
+      "away": true,
+      "special": false,
+      "location": "Kent Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "3:45PM",
+      "team": "Girls Bowling",
+      "opponent": "Streetsboro",
+      "away": true,
+      "special": false,
+      "location": "Kent Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "6:00PM",
+      "team": "Wrestling",
+      "opponent": "Stow",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "6:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "6:30PM",
+      "team": "Gymnastics",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Elite Solon",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "10:00AM",
+      "team": "Boys JV Basketball",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "11:30AM",
+      "team": "Girls JV Basketball",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "9:30AM",
+      "team": "Boys Bowling",
+      "opponent": "Nordonia JV Tournament",
+      "away": true,
+      "special": false,
+      "location": "North Woods Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "9:30AM",
+      "team": "Girls Bowling",
+      "opponent": "Nordonia JV Tournament",
+      "away": true,
+      "special": false,
+      "location": "North Woods Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "11:00AM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Garfield Invitational",
+      "away": true,
+      "special": false,
+      "location": "Garfield Heights",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:00AM",
+      "team": "Wrestling",
+      "opponent": "Brookside Brawl",
+      "away": true,
+      "special": false,
+      "location": "Brookside High School",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Brecksville-Broadview Heights",
+      "away": true,
+      "special": false,
+      "location": "Brecksville-Broadview Heights High School",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Brecksville Broadview Heights",
+      "away": true,
+      "special": false,
+      "location": "Brecksville Broadview Heights",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Brecksville- Broadview Heights",
+      "away": true,
+      "special": false,
+      "location": "Brecksville- Broadview Heights",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "11:30AM",
+      "team": "Girls JV Basketball",
+      "opponent": "Solon",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "1:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Solon",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "3:00PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Wadsworth",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "4:30PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Wadsworth",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "6:00PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Wadsworth",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "11:30AM",
+      "team": "Gymnastics",
+      "opponent": "Gym World (Twinsburg)",
+      "away": false,
+      "special": false,
+      "location": "Gym World - Twinsburg",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "3:00PM",
+      "team": "Swimming & Diving",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "6:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Newark (Lakota West Shootout)",
+      "away": true,
+      "special": false,
+      "location": "Newark (Lakota West Shootout)",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "10:00AM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Lakota West",
+      "away": true,
+      "special": false,
+      "location": "Lakota West",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Barberton",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Stow",
+      "away": true,
+      "special": false,
+      "location": "Stow",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Stow",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "North Royalton",
+      "away": true,
+      "special": false,
+      "location": "Yorktown Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "North Royalton",
+      "away": true,
+      "special": false,
+      "location": "Yorktown Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "4:30PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "4:00PM",
+      "team": "Wrestling",
+      "opponent": "A Woodmore Classic",
+      "away": true,
+      "special": false,
+      "location": "Woodmore",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "7:00PM",
+      "team": "Gymnastics",
+      "opponent": "Senior Night",
+      "away": true,
+      "special": false,
+      "location": "Gym World",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "10:00AM",
+      "team": "Swimming & Diving",
+      "opponent": "Suburban League Championship Meet",
+      "away": true,
+      "special": false,
+      "location": "University of Akron",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "11:30AM",
+      "team": "Girls JV Basketball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "12:00PM",
+      "team": "Boys Bowling",
+      "opponent": "G-Men Classic",
+      "away": true,
+      "special": false,
+      "location": "Skylane Bowling (Varsity)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "1:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "9:00AM",
+      "team": "Wrestling",
+      "opponent": "A Woodmore Classic",
+      "away": true,
+      "special": false,
+      "location": "Woodmore",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "12:00PM",
+      "team": "Girls Bowling",
+      "opponent": "G-Men Classic",
+      "away": true,
+      "special": false,
+      "location": "Skylane Bowling (Varsity)",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Highland",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Highland",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "6:00PM",
+      "team": "Swimming & Diving",
+      "opponent": "Copley",
+      "away": true,
+      "special": false,
+      "location": "Copley",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "3:45PM",
+      "team": "Boys Bowling",
+      "opponent": "Stow",
+      "away": true,
+      "special": false,
+      "location": "Kent Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "3:45PM",
+      "team": "Girls Bowling",
+      "opponent": "Stow",
+      "away": true,
+      "special": false,
+      "location": "Kent Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Solon",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "2:00PM",
+      "team": "Wrestling",
+      "opponent": "Twinsburg Duals",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-18",
+      "time": "9:00AM",
+      "team": "Boys Bowling",
+      "opponent": "Brush Arc Tournament",
+      "away": true,
+      "special": false,
+      "location": "Roseland Lanes (Varsity)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-18",
+      "time": "9:00AM",
+      "team": "Girls Bowling",
+      "opponent": "Brush Arc Tournament",
+      "away": true,
+      "special": false,
+      "location": "Roseland Lanes (Varsity)",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Brecksville",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Brecksville",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Rollhouse Solon",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Rollhouse Solon",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Hudson",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "6:00PM",
+      "team": "Swimming & Diving",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg Fitness Center",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Hudson",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Hudson",
+      "away": true,
+      "special": false,
+      "location": "Hudson",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Hudson",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "5:00PM",
+      "team": "Wrestling",
+      "opponent": "Shaw & Garfield Heights W/University",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Aurora",
+      "away": true,
+      "special": false,
+      "location": "Aurora",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "3:30PM",
+      "team": "Special Event",
+      "opponent": "David Mariola \u2013 T.A.B. Middle School Wrestling Invitational",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "TBD",
+      "team": "Gymnastics",
+      "opponent": "HS Challenge",
+      "away": true,
+      "special": false,
+      "location": "Cleveland Public Auditorium",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "10:00AM",
+      "team": "Boys Bowling",
+      "opponent": "Tomahawk",
+      "away": true,
+      "special": false,
+      "location": "AMF Riviera Lanes (JV)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "10:00AM",
+      "team": "Girls Bowling",
+      "opponent": "Tomahawk",
+      "away": true,
+      "special": false,
+      "location": "AMF Riviera Lanes (JV)",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "11:30AM",
+      "team": "Girls JV Basketball",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "1:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Revere",
+      "away": true,
+      "special": false,
+      "location": "Revere",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "8:30AM",
+      "team": "Special Event",
+      "opponent": "David Mariola \u2013 T.A.B. Middle School Wrestling Invitational",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "4:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Cleveland Central Catholic",
+      "away": true,
+      "special": false,
+      "location": "Brush",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "9:30AM",
+      "team": "Boys Bowling",
+      "opponent": "Wildcat Baker Bash Tournament",
+      "away": true,
+      "special": false,
+      "location": "Rollhouse Parma (Varsity)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "9:30AM",
+      "team": "Girls Bowling",
+      "opponent": "Wildcat Baker Bash Tournament",
+      "away": true,
+      "special": false,
+      "location": "Rollhouse Parma (Varsity)",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-25",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Solon",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-25",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Solon",
+      "away": false,
+      "special": false,
+      "location": "Rosland Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Nordonia",
+      "away": true,
+      "special": false,
+      "location": "Nordonia",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "4:00PM",
+      "team": "Boys Bowling",
+      "opponent": "Wadsworth",
+      "away": true,
+      "special": false,
+      "location": "Kolony Bowl",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "4:00PM",
+      "team": "Girls Bowling",
+      "opponent": "Wadsworth",
+      "away": true,
+      "special": false,
+      "location": "Kolony Bowl",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "THS Swimming & Diving Senior Night",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg Fitness Center",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "6:00PM",
+      "team": "Swimming & Diving",
+      "opponent": "Brush",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg Fitness Center",
+      "source": "Swimming & Diving Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Stow",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Stow",
+      "away": true,
+      "special": false,
+      "location": "Stow",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "10:00AM",
+      "team": "Girls Bowling",
+      "opponent": "Nordonia Baker Bash",
+      "away": true,
+      "special": false,
+      "location": "North woods Lanes",
+      "source": "Girls Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "10:00AM",
+      "team": "Wrestling",
+      "opponent": "Suburban League",
+      "away": true,
+      "special": false,
+      "location": "Highland",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "11:30AM",
+      "team": "Girls JV Basketball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "1:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "10:30AM",
+      "team": "Gymnastics",
+      "opponent": "North Olmsted",
+      "away": true,
+      "special": false,
+      "location": "XTreme",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "12:30PM",
+      "team": "Boys Bowling",
+      "opponent": "Nordonia Baker Bash",
+      "away": true,
+      "special": false,
+      "location": "North Woods Lanes (Varsity)",
+      "source": "Boys Bowling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-02",
+      "time": "4:30PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Mayfield",
+      "away": true,
+      "special": false,
+      "location": "Mayfield",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-02",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-02",
+      "time": "5:30PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Akron East Community Center",
+      "away": true,
+      "special": false,
+      "location": "Akron East Community Center",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-02",
+      "time": "7:00PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Akron East",
+      "away": true,
+      "special": false,
+      "location": "Akron East",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-03",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "WRA",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-03",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "WRA",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "5:00PM",
+      "team": "RBC Boys Basketball",
+      "opponent": "Kenston",
+      "away": false,
+      "special": false,
+      "location": "Chamberlin Middle School",
+      "source": "RBC Boys Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "5:00PM",
+      "team": "RBC Girls Basketball",
+      "opponent": "Kenston",
+      "away": true,
+      "special": false,
+      "location": "Kenston",
+      "source": "RBC Girls Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "6:00PM",
+      "team": "Wrestling",
+      "opponent": "Crestwood",
+      "away": true,
+      "special": false,
+      "location": "Crestwood",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-05",
+      "time": "6:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-05",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-06",
+      "time": "10:00AM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-06",
+      "time": "11:30AM",
+      "team": "Boys JV Basketball",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-06",
+      "time": "1:00PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Barberton",
+      "away": true,
+      "special": false,
+      "location": "Barberton",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-10",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-10",
+      "time": "6:30PM",
+      "team": "Special Event",
+      "opponent": "THS Girls Basketball Senior Night",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2027-02-10",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Copley",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-11",
+      "time": "6:00PM",
+      "team": "Wrestling",
+      "opponent": "Solon",
+      "away": true,
+      "special": false,
+      "location": "Solon",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-13",
+      "time": "10:00AM",
+      "team": "Wrestling",
+      "opponent": "Ben Vitron Duals",
+      "away": true,
+      "special": false,
+      "location": "Independence",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-13",
+      "time": "11:30AM",
+      "team": "Girls JV Basketball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-13",
+      "time": "12:00PM",
+      "team": "Gymnastics",
+      "opponent": "Win the Day",
+      "away": true,
+      "special": false,
+      "location": "Anderson HS",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-13",
+      "time": "1:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Nordonia",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-16",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-16",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-16",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-17",
+      "time": "5:30PM",
+      "team": "Girls JV Basketball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls JV Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-17",
+      "time": "7:00PM",
+      "team": "Girls Varsity Basketball",
+      "opponent": "Mayfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Girls Varsity Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-18",
+      "time": "5:00PM",
+      "team": "Special Event",
+      "opponent": "THS Wrestling Senior Night",
+      "away": false,
+      "special": true,
+      "location": "Twinsburg High School",
+      "source": "_Special Events.txt"
+    },
+    {
+      "date": "2027-02-18",
+      "time": "6:00PM",
+      "team": "Wrestling",
+      "opponent": "Senior Night Dual vs.Akron North",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Wrestling Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Revere",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-20",
+      "time": "TBD",
+      "team": "Gymnastics",
+      "opponent": "Conference",
+      "away": true,
+      "special": false,
+      "location": "Brecksville-Broadview Heights HS",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-23",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Garfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-23",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Garfield",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-23",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Garfield Heights",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-26",
+      "time": "4:30PM",
+      "team": "Boys Freshman Basketball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Freshman Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-26",
+      "time": "6:00PM",
+      "team": "Boys JV Basketball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys JV Basketball Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-26",
+      "time": "7:30PM",
+      "team": "Boys Varsity Basketball",
+      "opponent": "Aurora",
+      "away": false,
+      "special": false,
+      "location": "Twinsburg High School Gym",
+      "source": "Boys Varsity Basketball Schedule 2026.pdf"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "TBD",
+      "team": "Gymnastics",
+      "opponent": "Districts",
+      "away": true,
+      "special": false,
+      "location": "Hudson HS",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "TBD",
+      "team": "Gymnastics",
+      "opponent": "Districts",
+      "away": true,
+      "special": false,
+      "location": "HS",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    },
+    {
+      "date": "2027-03-06",
+      "time": "TBD",
+      "team": "Gymnastics",
+      "opponent": "States",
+      "away": true,
+      "special": false,
+      "location": "Hilliard Bradley HS",
+      "source": "Gymnastics Schedule 2026_.pdf"
+    }
+  ]
+}

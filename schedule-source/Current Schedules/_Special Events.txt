@@ -1,0 +1,36 @@
+Special Events
+
+Date		Time		Duration	Event																	Location
+08/05/2026	5:00 PM		120 Min		Boys JV Soccer vs Eastlake (Scrimmage)								Home
+08/05/2026	7:00 PM		120 Min		Boys Varsity Soccer vs Eastlake (Scrimmage)							Home
+08/07/2026	5:00 PM		180 Min		Varsity Football Scrimmage											Home
+08/08/2026	3:00 PM		120 Min		Boys JV Soccer vs Olmstead Falls (Scrimmage)						Away
+08/08/2026	5:00 PM		120 Min		Boys Varsity Soccer vs Olmstead Falls (Scrimmage)					Away
+08/08/2026	5:00 PM		120 Min		Girls JV Soccer vs Medina (Scrimmage)								Away
+08/08/2026	7:00 PM		120 Min		Girls Varsity Soccer vs Medina (Scrimmage)							Away
+08/10/2026	5:00 PM		120 Min		Boys JV Soccer vs Lakewood (Scrimmage)								Home
+08/10/2026	7:00 PM		120 Min		Boys Varsity Soccer vs Lakewood (Scrimmage)							Home
+08/13/2026	5:00 PM		180 min		Varsity Football Scrimmage											Home
+08/21/2026	4:00 PM		120 Min		Back to School Tailgate												Twinsburg High School Stadium
+08/21/2026	6:15 PM		45 Min		THS Stadium Re-Dedication											Twinsburg High School Stadium
+09/25/2026	6:00 PM		60 Min		Senior Night (XC, Golf, Tennis, etc)								Twinsburg High School Stadium
+09/26/2026	4:30 PM		30 Min		Youth Soccer Day - Girls											Home
+09/26/2026	6:30 PM		30 Min		Youth Soccer Day - Boys												Home
+09/29/2026	6:30 PM		30 Min		THS Boys Soccer Senior Night										Home
+10/02/2026	6:00 PM		60 Min		Homecoming Parade and Court											Twinsburg High School Stadium
+10/08/2026	6:30 PM		30 min		THS Volleyball Senior Night											Twinsburg High School
+10/10/2026	6:30 PM		30 Min		THS Girls Soccer Senior Night										Home
+10/16/2026	6:00 PM		60 Min		Senior Night (Football, Band, Cheer)								Twinsburg High School Stadium
+10/26/2026	5:00 PM		60 Min		Twinsburg Girls Volleyball vs Austintown-Fitch - District Semifinal	Austintown Fitch High School
+10/26/2026	7:00 PM		120 Min		Twinsburg Girls Soccer vs Warren G. Harding - District Semifinal	Home
+10/28/2026	5:00 PM		60 Min		Twinsburg Girls Volleyball vs Lakewood - District Final				Maple Heights High School
+10/28/2026	7:00 PM		120 Min		Twinsburg Boys Soccer vs Massillon Washington - District Semifinal	Home
+10/31/2026	2:00 PM		120 Min		Twinsburg Girls Soccer vs North Royalton - District Final			Howland High School
+10/31/2026	11:00 AM	120 Min		Twinsburg Boys Soccer vs Walsh - District Final						Strongsville High School
+11/04/2026	7:00 PM		120 Min		Twinsburg Boys Soccer vs Hoover - Regional Semi-Final				Bo Rein Stadium - Niles McKinley High School
+11/08/2026	2:00 PM		120 Min		Twinsburg Boys Soccer vs Brecksville-Broadview Hts - Regional Final	Tallmadge High School
+01/27/2027	5:00 PM		60 Min		THS Swimming & Diving Senior Night									Twinsburg Fitness Center
+01/22/2027	3:30 PM		7.5 Hours	David Mariola – T.A.B. Middle School Wrestling Invitational			Twinsburg High School
+01/23/2027	8:30 AM		8 Hours		David Mariola – T.A.B. Middle School Wrestling Invitational			Twinsburg High School
+02/10/2027	6:30 PM		30 Min		THS Girls Basketball Senior Night									Twinsburg High School
+02/18/2027	5:00 PM		60 Min		THS Wrestling Senior Night											Twinsburg High School
