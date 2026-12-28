@@ -12,6 +12,7 @@ on:
       - 'schedule-source/Current Schedules/_Home Locations.txt'
       - 'schedule-source/Current Schedules/_Schedule Corrections.json'
       - '.github/workflows/refresh-schedule.yml'
+      - 'schedule-source/refresh-request.json'
 permissions:
   contents: write
 concurrency:
