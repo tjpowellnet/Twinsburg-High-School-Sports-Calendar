@@ -1,8 +1,10 @@
 name: Refresh Twinsburg athletic schedules
 on:
   schedule:
-    - cron: '17 11 * * *'
-    - cron: '47 11 * * *'
+    - cron: '17 6 * * *'
+      timezone: America/New_York
+    - cron: '47 6 * * *'
+      timezone: America/New_York
   workflow_dispatch:
   push:
     branches: [main]
