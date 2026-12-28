@@ -1,20 +1,7 @@
 name: Refresh Twinsburg athletic schedules
 on:
-  schedule:
-    - cron: '17 6 * * *'
-      timezone: America/New_York
-    - cron: '47 6 * * *'
-      timezone: America/New_York
+  # Automatic refresh is handled by the Mac LaunchAgent; keep this as a manual fallback.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'schedule-source/Current Schedules/_Special Events.txt'
-      - 'schedule-source/Current Schedules/_Event Durations.txt'
-      - 'schedule-source/Current Schedules/_Home Locations.txt'
-      - 'schedule-source/Current Schedules/_Schedule Corrections.json'
-      - '.github/workflows/refresh-schedule.yml'
-      - 'schedule-source/refresh-request.json'
 permissions:
   contents: write
 concurrency:
