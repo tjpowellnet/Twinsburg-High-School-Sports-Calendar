@@ -12,3 +12,6 @@ __pycache__/
 # Retired cloud-processing inputs and obsolete website data.
 /schedule-source/
 /events.json
+
+# Obsolete calendar metadata is no longer generated.
+/_data/calendar.yml
