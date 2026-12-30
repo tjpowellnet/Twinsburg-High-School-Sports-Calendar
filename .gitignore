@@ -15,3 +15,6 @@ __pycache__/
 
 # Obsolete calendar metadata is no longer generated.
 /_data/calendar.yml
+
+# Preserve the static illustration embedded in the August 4 article.
+!/Example PDF -- 2026-08-04 Twinsburg Sports Calendar Report.jpg
