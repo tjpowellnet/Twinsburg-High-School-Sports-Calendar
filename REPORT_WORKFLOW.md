@@ -1,7 +1,12 @@
-# Schedule reports are local-only
+# Current calendar and report workflow
 
-Generate and validate schedule PDF reports and weekly JPEG calendars on the Mac.
-Do not upload generated schedule PDFs or JPEGs to this repository. The existing
-THS-Sports.ics subscription feed continues on GitHub Pages; the public schedule
-website receives its data directly through Sites. Source school PDFs, tournament
-brackets, and the subscription guide have separate purposes and remain intact.
+Schedule processing runs on the Mac mini. School PDF sources and maintained rules
+remain local. The Mac publishes THS-Sports.ics to GitHub Pages and uploads website
+events.json directly to Sites. The old schedule-source tree, GitHub refresh action,
+and GitHub events.json were retired and removed.
+
+Generate and validate schedule PDF reports and weekly JPEG calendars locally.
+Do not upload generated schedule PDFs or JPEGs to this repository. Tournament
+brackets, the subscription guide, and calendar subscription examples are separate
+published resources. Keep the ICS subscription URL stable. The existing
+_data/calendar.yml is retained for compatibility with the calendar-only publisher.

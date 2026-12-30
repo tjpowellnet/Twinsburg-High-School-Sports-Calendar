@@ -1,5 +1,3 @@
-schedule-source/tmp/
-schedule-source/Weekly Reports/
 __pycache__/
 
 # Generated schedule reports are local-only.
@@ -10,3 +8,7 @@ __pycache__/
 /reports/*.pdf
 /reports/*.jpg
 /reports/*.jpeg
+
+# Retired cloud-processing inputs and obsolete website data.
+/schedule-source/
+/events.json
